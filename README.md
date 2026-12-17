@@ -8,7 +8,7 @@
 >
 > The revised and corrected study, with a real SRU, five seeds per model, significance
 > tests, a replication on a second machine and an inter-patient evaluation, is here:
-> **https://github.com/samratadityakpd/ecg-ensemble-benchmark**
+> **https://github.com/samratadityakpd/ECG-Ensemble-Benchmark**
 >
 > Please use the new repository for any further work.
 
